@@ -36,9 +36,9 @@ const Footer = () => {
         <div className="footer-social">
           <h3>Follow Us</h3>
           <div className="social-icons">
-            <a href="#" target="_blank" rel="noreferrer">Facebook</a>
-            <a href="#" target="_blank" rel="noreferrer">Instagram</a>
-            <a href="#" target="_blank" rel="noreferrer">Twitter</a>
+            <button onClick={() => window.open('#', '_blank')} className="social-link">Facebook</button>
+            <button onClick={() => window.open('#', '_blank')} className="social-link">Instagram</button>
+            <button onClick={() => window.open('#', '_blank')} className="social-link">Twitter</button>
           </div>
         </div>
 
