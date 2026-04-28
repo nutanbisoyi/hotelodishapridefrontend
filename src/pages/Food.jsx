@@ -1,8 +1,8 @@
 import React from 'react';
-import odiathaliImg from './Odiathali.jpg';
-import pakhalaImg from './pakhalaimg.webp';
-import chennaImg from './chhenapoda.webp';
-import heroImg from './hop1stimg.jpeg';
+import odiathaliImg from '../assets/images/Odiathali.jpg';
+import pakhalaImg from '../assets/images/pakhalaimg.webp';
+import chennaImg from '../assets/images/chhenapoda.webp';
+import heroImg from '../assets/images/hop1stimg.jpeg';
 
 const OdishaFood = () => {
   return (

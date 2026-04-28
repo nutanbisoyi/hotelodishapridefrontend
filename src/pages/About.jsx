@@ -1,30 +1,24 @@
-// import React from 'react';
-import "./about.css";
-import Home2 from './Home2';
+import React from "react";
+import "../styles/about.css";
 
-import hop3rdimg from './hop3rdimg.jpeg';
-import odiathali from './Odiathali.jpg';
-import merraigeparty from './merraigeparty.png';
-import RoomService from './roomservice.webp';
+import hop3rdimg from "../assets/images/hop3rdimg.jpeg";
+import odiathali from "../assets/images/Odiathali.jpg";
+import merraigeparty from "../assets/images/merraigeparty.png";
+import roomServiceImage from "../assets/images/roomservice.webp";
 
-import foodVideo from './Food-video.mp4';
-import roomVideo from './Room-video.mp4';
-import eventVideo from './Event-video.mp4';
-import tourismVideo from './Tourism-video.mp4';
-
+import foodVideo from "../assets/videos/Food-video.mp4";
+import roomVideo from "../assets/videos/Room-video.mp4";
+import eventVideo from "../assets/videos/Event-video.mp4";
+import tourismVideo from "../assets/videos/Tourism-video.mp4";
 
 const About = () => {
   return (
     <div>
-      <Home2 />
-
       <div className="about-container">
-
-        {/* About Section */}
         <section className="about-text">
           <h1>About Us</h1>
           <p>
-            Welcome to our hotel, where tradition meets taste and every meal tells a story of Odisha’s rich culinary heritage.
+            Welcome to our hotel, where tradition meets taste and every meal tells a story of Odisha's rich culinary heritage.
             <br /><br />
             We proudly serve authentic Odisha traditional food, prepared using age-old recipes passed down through generations.
             From the comforting flavors of Dalma and Santula to the irresistible sweetness of Chuda Mix and Chhena Poda,
@@ -40,7 +34,6 @@ const About = () => {
           </p>
         </section>
 
-        {/* Gallery Section */}
         <section className="photos-section">
           <h2>Our Gallery</h2>
 
@@ -51,11 +44,10 @@ const About = () => {
             <img src="https://img-cdn.publive.online/fit-in/1200x675/odishatv/media/post_attachments/uploadimage/library/16_9/16_9_0/odisha-tourism_1627020036.jpg" alt="Traveling" />
             <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/fd/d0/eb/hotel-la.jpg" alt="Luxury Room" />
             <img src="https://www.lemontreehotels.com/uploads/hotelevent/29_Jun_2023_01_21_32Facilities%20Banquet%20Hall%203.jpg" alt="Banquet Hall" />
-            <img src={RoomService} alt="RoomService" />
+            <img src={roomServiceImage} alt="Room Service" />
           </div>
         </section>
 
-        {/* Videos Section */}
         <section className="videos-section">
           <h2>Our Videos</h2>
 
@@ -77,7 +69,6 @@ const About = () => {
             </video>
           </div>
         </section>
-
       </div>
     </div>
   );

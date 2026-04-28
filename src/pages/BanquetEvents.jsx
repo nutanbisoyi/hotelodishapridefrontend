@@ -1,8 +1,8 @@
 import React from 'react';
-import heroImg from './Event-hall.jpeg';
-import event1Img from './wedding-hall.jpeg';
-import event2Img from './corporare-hall.jpg';
-import event3Img from './private-party.webp';
+import heroImg from '../assets/images/Event-hall.jpeg';
+import event1Img from '../assets/images/wedding-hall.jpeg';
+import event2Img from '../assets/images/corporare-hall.jpg';
+import event3Img from '../assets/images/private-party.webp';
 
 const BanquetEvents = () => {
   return (

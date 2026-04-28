@@ -1,8 +1,8 @@
 import React from 'react';
-import heroImg from './roomservice.webp';
-import service1Img from './Breakfast.webp';
-import service2Img from './meal.webp';
-import service3Img from './Dinner.webp';
+import heroImg from '../assets/images/roomservice.webp';
+import service1Img from '../assets/images/Breakfast.webp';
+import service2Img from '../assets/images/meal.webp';
+import service3Img from '../assets/images/Dinner.webp';
 
 const RoomService = () => {
   return (

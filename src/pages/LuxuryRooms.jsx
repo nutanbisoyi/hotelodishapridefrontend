@@ -1,14 +1,12 @@
-import React from 'react';
-import heroImg from './hotel-room.jpg';
-import room1Img from './Deluxe-Room.jpg';
-import room2Img from './executive-suite.jpg';
-import room3Img from './presidential-suite.jpg';
+import React from "react";
+import heroImg from "../assets/images/hotel-room.jpg";
+import room1Img from "../assets/images/Deluxe-Room.jpg";
+import room2Img from "../assets/images/executive-suite.jpg";
+import room3Img from "../assets/images/presidential-suite.jpg";
 
-const luxuryrooms = () => {
+const LuxuryRooms = () => {
   return (
     <div className="luxury-room-page">
-
-      {/* Hero Section */}
       <header
         className="relative bg-cover bg-center text-white text-center h-96 flex flex-col justify-center items-center"
         style={{ backgroundImage: `url(${heroImg})` }}
@@ -20,15 +18,12 @@ const luxuryrooms = () => {
         </div>
       </header>
 
-      {/* Rooms Section */}
       <section className="rooms-section py-16 px-4 text-center bg-gray-50">
         <h2 className="text-3xl md:text-4xl font-semibold text-red-600 mb-12">Our Luxury Rooms</h2>
 
         <div className="rooms-container grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-
-          {/* Room 1 */}
           <div className="room-card bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
-            <img src={room1Img} alt="Deluxe Room" className="w-full h-56 object-cover"/>
+            <img src={room1Img} alt="Deluxe Room" className="w-full h-56 object-cover" />
             <div className="p-4">
               <h3 className="text-xl font-semibold text-red-500 mb-2">Deluxe Room</h3>
               <p className="text-gray-700 text-sm md:text-base">
@@ -37,9 +32,8 @@ const luxuryrooms = () => {
             </div>
           </div>
 
-          {/* Room 2 */}
           <div className="room-card bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
-            <img src={room2Img} alt="Executive Suite" className="w-full h-56 object-cover"/>
+            <img src={room2Img} alt="Executive Suite" className="w-full h-56 object-cover" />
             <div className="p-4">
               <h3 className="text-xl font-semibold text-red-500 mb-2">Executive Suite</h3>
               <p className="text-gray-700 text-sm md:text-base">
@@ -48,9 +42,8 @@ const luxuryrooms = () => {
             </div>
           </div>
 
-          {/* Room 3 */}
           <div className="room-card bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
-            <img src={room3Img} alt="Presidential Suite" className="w-full h-56 object-cover"/>
+            <img src={room3Img} alt="Presidential Suite" className="w-full h-56 object-cover" />
             <div className="p-4">
               <h3 className="text-xl font-semibold text-red-500 mb-2">Presidential Suite</h3>
               <p className="text-gray-700 text-sm md:text-base">
@@ -58,12 +51,10 @@ const luxuryrooms = () => {
               </p>
             </div>
           </div>
-
         </div>
       </section>
-
     </div>
   );
 };
 
-export default luxuryrooms;
+export default LuxuryRooms;

@@ -1,13 +1,11 @@
 import React from "react";
-import "./service.css";
+import "../styles/service.css";
 import { useNavigate } from "react-router-dom";
-import Home2 from "./Home2";
 
-// ✅ Correct imports
-import pakhalImg from "./pakhalaimg.webp";
-import roomImg from "./hotel-room.jpg";
-import banquetImg from "./Event-hall.jpeg";
-import serviceImg from "./roomservice.webp";
+import pakhalImg from "../assets/images/pakhalaimg.webp";
+import roomImg from "../assets/images/hotel-room.jpg";
+import banquetImg from "../assets/images/Event-hall.jpeg";
+import serviceImg from "../assets/images/roomservice.webp";
 
 const Service = () => {
   const navigate = useNavigate();
@@ -41,8 +39,6 @@ const Service = () => {
 
   return (
     <div>
-      <Home2 />
-
       <div className="services">
         <h2 className="heading">Our Services</h2>
 
